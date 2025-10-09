@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: demo
+    database: analytics
+    schema: demo_yash
+    tables:
+      - name: bike
+      - name: weather
